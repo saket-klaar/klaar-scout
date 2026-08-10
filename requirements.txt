@@ -1,0 +1,5 @@
+flask
+anthropic
+requests
+beautifulsoup4
+playwright==1.49.0
